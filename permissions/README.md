@@ -13,3 +13,4 @@ Permissions scripts, starting with 0-iam_betty to switch to betty.
 - 12-directory_permissions: creates my_dir with 751 permissions using mkdir -m.
 - 13-change_group: changes group owner of hello to school (also copied to /tmp).
 - 14-change_owner_and_group: changes owner to vincent and group to staff for all files and directories (also copied to /tmp).
+- 15-symbolic_link_permissions: changes owner and group of symlink _hello to vincent:staff using -h (also copied to /tmp).
