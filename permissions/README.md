@@ -9,3 +9,4 @@ Permissions scripts, starting with 0-iam_betty to switch to betty.
 - 8-james_bond: sets hello permissions to 007 (no owner/group permissions, full permissions for others).
 - 9-John_Doe: sets hello permissions to 753 (-rwxr-x-wx) without commas.
 - 10-mirror_permissions: mirrors olleh's permissions onto hello using --reference.
+- 11-directories_permissions: adds execute permission to subdirectories only without modifying regular files.
