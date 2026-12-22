@@ -8,3 +8,4 @@ Permissions scripts, starting with 0-iam_betty to switch to betty.
 - 7-everybody: adds execute permission to owner, group, and others on hello without commas.
 - 8-james_bond: sets hello permissions to 007 (no owner/group permissions, full permissions for others).
 - 9-John_Doe: sets hello permissions to 753 (-rwxr-x-wx) without commas.
+- 10-mirror_permissions: mirrors olleh's permissions onto hello using --reference.
