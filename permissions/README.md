@@ -14,3 +14,4 @@ Permissions scripts, starting with 0-iam_betty to switch to betty.
 - 13-change_group: changes group owner of hello to school (also copied to /tmp).
 - 14-change_owner_and_group: changes owner to vincent and group to staff for all files and directories (also copied to /tmp).
 - 15-symbolic_link_permissions: changes owner and group of symlink _hello to vincent:staff using -h (also copied to /tmp).
+- 16-if_only: changes owner of hello to vincent only if currently owned by guillaume (also copied to /tmp).
