@@ -11,3 +11,4 @@ Permissions scripts, starting with 0-iam_betty to switch to betty.
 - 10-mirror_permissions: mirrors olleh's permissions onto hello using --reference.
 - 11-directories_permissions: adds execute permission to subdirectories only without modifying regular files.
 - 12-directory_permissions: creates my_dir with 751 permissions using mkdir -m.
+- 13-change_group: changes group owner of hello to school (also copied to /tmp).
