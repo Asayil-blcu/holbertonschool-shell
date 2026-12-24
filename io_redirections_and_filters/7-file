@@ -1,2 +1,2 @@
 #!/bin/bash
-python3 -c 'open("\\*\\\\\x27\"Best School\"\\x27\\\\\\*$?*****:)", "w").write("Best School\n")'
+python3 -c 'q = chr(39); name = "\\*\\\\" + q + "\"Best School\"" + q + "\\\\*$\x3f*****:)"; open(name, "w").write("Best School\n")'
