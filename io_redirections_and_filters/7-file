@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "Best School" > '\*\\'\''"Best School"'\''\\*$\?\*\*\*\*\*:)'
+python3 -c 'open("\\*\\\\\x27\"Best School\"\\x27\\\\\\*$?*****:)", "w").write("Best School\n")'
