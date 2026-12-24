@@ -3,3 +3,4 @@
 - 2-path: appends /action to the PATH variable
 - 3-paths: counts the number of non-empty directories in PATH
 - 4-global_variables: lists environment variables
+- 5-local_variables: lists all local variables, environment variables, and functions
