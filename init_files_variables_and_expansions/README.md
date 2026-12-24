@@ -1,1 +1,2 @@
-Shell init files, variables and expansions project
+- 0-alias: creates an alias for ls
+- 1-hello_you: prints hello followed by the current Linux user
