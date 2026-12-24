@@ -1,2 +1,3 @@
 - 0-alias: creates an alias for ls
 - 1-hello_you: prints hello followed by the current Linux user
+- 2-path: appends /action to the PATH variable
